@@ -1,0 +1,27 @@
+GOGGLES LIVE - LICENCE AGREEMENT
+
+Copyright (c) 2026 Albo, https://t.me/albofpv
+
+By installing or using Goggles Live you accept these terms. If you do not accept them, do not install or use the program.
+
+1. Free to use
+Goggles Live is free. You may install it on any number of computers and use it for private and for commercial work, such as live streams and events.
+
+2. Passing it on
+You may give other people the original installer, unchanged and free of charge. The official place to get Goggles Live is https://t.me/albofpv. A copy from anywhere else may have been altered; check it against the SHA-256 checksum published there.
+
+3. What is not allowed
+You may not:
+- sell Goggles Live or charge for access to it;
+- distribute a changed version of it;
+- remove or replace the author's name, links or support details;
+- present Goggles Live as your own work.
+
+4. Other people's work inside
+Goggles Live comes with components that keep their own licences. FFmpeg, in the "ffmpeg" folder, is a separate program under the GNU General Public License version 3; nothing in this agreement limits the rights that licence gives you. The notices for all components are in the "Licences" folder next to the program.
+
+5. DJI
+DJI is a trademark of its owner. Goggles Live is an independent program. It is not made, approved or supported by DJI.
+
+6. No warranty
+Goggles Live is provided "as is", without warranty of any kind. To the extent the law allows, the author is not liable for any loss or damage from using it or being unable to use it, including lost recordings and interrupted live streams.

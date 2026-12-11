@@ -1,0 +1,80 @@
+Goggles Live - third-party notices
+==================================
+
+Goggles Live is an independent program. It is not made, approved or supported by
+DJI. DJI is a trademark of its owner.
+
+
+1. DJI Goggles Bridge
+---------------------
+The part of Goggles Live that receives the stock live view of DJI Goggles 3 is based
+on DJI Goggles Bridge by Baptiste Hutteau and contributors:
+
+    https://github.com/Evols/dji-goggles-bridge
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+    https://creativecommons.org/licenses/by/4.0/
+
+Changes: the protocol handling was rewritten in C# and adapted for Goggles Live.
+
+
+2. FFmpeg
+---------
+Goggles Live starts FFmpeg as a separate program to decode and encode video. The
+copy in the "ffmpeg" folder is an unmodified build from www.gyan.dev.
+
+    https://ffmpeg.org
+    https://www.gyan.dev/ffmpeg/builds/
+
+Licence: GNU General Public License, version 3. The full text is in ffmpeg\LICENSE.
+The build's version, its configuration and the link to the exact source code it was
+built from are in ffmpeg\README.txt.
+
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+
+
+3. Gyroflow lens profiles
+-------------------------
+The lens data for the "O3 Air Unit" and "O4 Air Unit" settings comes from the
+Gyroflow lens profiles:
+
+    https://github.com/gyroflow/lens_profiles
+
+Licence: CC0 1.0 Universal.
+
+The "O4 Air Unit Pro" setting uses the calibration that the camera itself writes into
+its recordings.
+
+
+4. Microsoft .NET
+-----------------
+Goggles Live runs on the .NET runtime and Windows Desktop runtime, which are included
+with the program.
+
+    https://github.com/dotnet/runtime
+    https://github.com/dotnet/wpf
+
+The MIT License (MIT)
+
+Copyright (c) .NET Foundation and Contributors
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
