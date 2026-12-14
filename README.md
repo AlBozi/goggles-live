@@ -11,12 +11,16 @@ Free. [Русское описание ниже](#goggles-live-по-русски
 ## What it does
 
 - Shows the goggles' live picture on the PC, with DJI Goggles 3 and DJI Goggles 2.
-- Records it to MP4, with sound from a microphone if you want.
+- Records it to MP4, with sound from a microphone if you want. Auto-record can save one file per flight on its own.
 - Sends a clean picture to a second screen, a projector or a video mixer over HDMI.
 - Streams live to YouTube, Twitch, Instagram or your own RTMP server.
+- Acts as a virtual webcam ("Goggles Live") in OBS, Zoom, Discord, Google Meet and Teams.
+- NDI output: sends video and audio to OBS, vMix and NDI-capable hardware on your network.
+- Local network server: shares the picture over your LAN as RTSP, SRT, WebRTC and HLS (WebRTC and HLS open in a browser).
+- All outputs can run at the same time.
 - Frame formats 16:9, 9:16 and 4:3; you choose which part of the picture goes into an upright frame.
 - Colour correction and your own LUT (.cube).
-- Lens correction for the O3 Air Unit, O4 Air Unit and O4 Air Unit Pro.
+- Lens correction for the O3 Air Unit and O4 Air Unit (Lite / Wide / Pro).
 - Light stabilisation for smooth flights (beta).
 - Help inside the program in English and Russian: the white FAQ button.
 
@@ -90,12 +94,16 @@ Albo — [t.me/albofpv](https://t.me/albofpv). Questions and problems: write the
 ## Что умеет
 
 - Показывает на компьютере живую картинку с очков DJI Goggles 3 и DJI Goggles 2.
-- Записывает её в MP4, при желании со звуком с микрофона.
+- Записывает её в MP4, при желании со звуком с микрофона. Авто-запись может сама сохранять один файл на вылет.
 - Выводит чистую картинку на второй экран, проектор или видеомикшер по HDMI.
 - Ведёт прямой эфир на YouTube, Twitch, Instagram или свой сервер RTMP.
+- Работает как виртуальная веб-камера («Goggles Live») в OBS, Zoom, Discord, Google Meet и Teams.
+- Выход NDI: передаёт видео и звук в OBS, vMix и NDI-совместимое оборудование в вашей сети.
+- Локальный сетевой сервер: раздаёт картинку по локальной сети как RTSP, SRT, WebRTC и HLS (WebRTC и HLS открываются в браузере).
+- Все выходы могут работать одновременно.
 - Форматы кадра 16:9, 9:16 и 4:3; для вертикального кадра вы сами выбираете нужную часть картинки.
 - Цветокоррекция и свой LUT (.cube).
-- Коррекция линзы для O3 Air Unit, O4 Air Unit и O4 Air Unit Pro.
+- Коррекция линзы для O3 Air Unit и O4 Air Unit (Lite / Wide / Pro).
 - Лёгкая стабилизация для плавных полётов (бета).
 - Справка внутри программы на русском и английском: белая кнопка FAQ.
 
