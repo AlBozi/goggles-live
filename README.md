@@ -2,7 +2,7 @@
 
 # Goggles Live
 
-**Live picture from DJI Goggles on a Windows PC: record it, send it to a screen or a video mixer, stream it.**
+**Live picture from DJI Goggles on a Windows PC: record it, stream it, use it as a webcam, send it over NDI or across your network, or out to a screen or video mixer.**
 
 Free. [Русское описание ниже](#goggles-live-по-русски).
 
@@ -85,7 +85,7 @@ Albo — [t.me/albofpv](https://t.me/albofpv). Questions and problems: write the
 
 # Goggles Live по-русски
 
-**Живая картинка с очков DJI на компьютере с Windows: запись, вывод на экран или видеомикшер, прямой эфир.**
+**Живая картинка с очков DJI на компьютере с Windows: запись, прямой эфир, виртуальная камера, вывод по NDI и по локальной сети, на экран или видеомикшер.**
 
 Бесплатно.
 
